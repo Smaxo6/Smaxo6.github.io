@@ -1,0 +1,146 @@
+<!doctype html>
+<html lang="fr">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#f8f6f0">
+  <meta name="description" content="Une pause créative, bloc après bloc. Découvrez PixelBlock Art : coloriage par numéros en relief, peintures célèbres, création libre et transformation de vos photos.">
+  <meta name="referrer" content="no-referrer">
+  <meta http-equiv="Content-Security-Policy" content="default-src 'self'; img-src 'self'; font-src 'self'; script-src 'self'; style-src 'self'; connect-src 'none'; object-src 'none'; base-uri 'none'; form-action 'none'">
+  <link rel="canonical" href="https://smaxo6.github.io/jeu/">
+  <link rel="icon" type="image/png" href="assets/icon-64.png">
+  <link rel="apple-touch-icon" href="assets/icon-192.png">
+  <link rel="preload" as="font" href="assets/manrope.ttf" type="font/ttf" crossorigin>
+  <link rel="stylesheet" href="style.css">
+  <meta property="og:type" content="website">
+  <meta property="og:locale" content="fr_FR">
+  <meta property="og:site_name" content="PixelBlock Art">
+  <meta property="og:title" content="PixelBlock Art — Votre pause créative">
+  <meta property="og:description" content="Des œuvres à révéler. Des photos à réinventer. Un peu de calme, beaucoup de couleur.">
+  <meta property="og:url" content="https://smaxo6.github.io/jeu/">
+  <meta property="og:image" content="https://smaxo6.github.io/jeu/assets/social.jpg">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta property="og:image:alt" content="PixelBlock Art, avec La Jeune Fille à la perle et La Grande Vague réalisées en blocs colorés.">
+  <meta name="twitter:card" content="summary_large_image">
+  <title>PixelBlock Art — Coloriage par numéros, création et détente</title>
+  <script defer src="site.js"></script>
+</head>
+<body>
+  <a class="skip-link" href="#contenu">Aller au contenu</a>
+  <header class="site-header shell">
+    <a class="brand" href="/jeu/" aria-label="PixelBlock Art, accueil">
+      <img src="assets/icon-192.png" width="44" height="44" alt="">
+      <span>PixelBlock <b>Art</b></span>
+    </a>
+    <nav aria-label="Navigation principale">
+      <a href="#colorier">Le jeu</a>
+      <a href="#atelier">L’atelier</a>
+      <a href="#questions">Questions</a>
+    </nav>
+    <a class="header-contact" href="mailto:pixelblockart.studio@gmail.com">Nous contacter</a>
+  </header>
+
+  <main id="contenu">
+    <section class="hero shell" aria-labelledby="hero-title">
+      <div class="hero-copy">
+        <p class="eyebrow">VOTRE PAUSE CRÉATIVE</p>
+        <h1 id="hero-title">Un peu de calme.<br>Beaucoup de <em>couleur.</em></h1>
+        <p class="intro">Un numéro, une couleur, un bloc. Et peu à peu, une œuvre prend vie sous vos doigts.</p>
+        <p class="hero-description">Retrouvez le plaisir de colorier, le relief en plus. Des peintures célèbres aux petits bonheurs du quotidien, créez à votre rythme.</p>
+        <a class="button primary" href="#colorier">Découvrir le jeu</a>
+        <p class="availability"><span class="tiny-block" aria-hidden="true"></span>Bientôt sur iPhone, iPad et Android</p>
+      </div>
+      <figure class="hero-art">
+        <div class="hero-backdrop" aria-hidden="true"></div>
+        <img class="pearl" src="assets/perle.webp" srcset="assets/perle-640.webp 640w, assets/perle.webp 1173w" sizes="(max-width: 720px) 78vw, 430px" width="1173" height="1536" fetchpriority="high" alt="La Jeune Fille à la perle de Vermeer, réinterprétée avec les blocs colorés du jeu.">
+        <div class="art-note"><span aria-hidden="true">✦</span> Le plaisir de la révélation</div>
+        <figcaption>La Jeune Fille à la perle · Une œuvre du jeu</figcaption>
+      </figure>
+    </section>
+
+    <section id="colorier" class="how-section" aria-labelledby="how-title">
+      <div class="shell how-layout">
+        <div class="reveal-demo">
+          <div class="comparison" id="comparison">
+            <img class="comparison-base" src="assets/vague-gray.webp" width="1536" height="1168" alt="La Grande Vague avant coloriage, en nuances de gris." loading="lazy">
+            <img class="comparison-color" src="assets/vague.webp" width="1536" height="1168" alt="" loading="lazy">
+            <div class="comparison-line" aria-hidden="true"><span>‹&nbsp; ›</span></div>
+            <span class="comparison-tag before" aria-hidden="true">Avant</span>
+            <span class="comparison-tag after" aria-hidden="true">Après</span>
+          </div>
+          <label for="reveal-range" class="slider-label">Faites glisser. Révélez les couleurs.</label>
+          <input id="reveal-range" type="range" min="0" max="100" value="58" aria-label="Révéler la version colorée de La Grande Vague" aria-valuetext="58 % en couleurs">
+          <p class="image-note">Aperçu du rendu du jeu · La Grande Vague, d’après Hokusai</p>
+        </div>
+        <div class="how-copy">
+          <p class="eyebrow">SIMPLE À PRENDRE EN MAIN</p>
+          <h2>Chaque bloc compte.<br>Chaque œuvre vous ressemble.</h2>
+          <p>Choisissez une couleur, repérez son numéro et glissez sur les cases correspondantes. Les blocs se posent, les détails apparaissent, l’image se révèle.</p>
+          <ul class="feature-list">
+            <li><span class="feature-mark" aria-hidden="true">✓</span>Des grilles faciles aux défis plus détaillés</li>
+            <li><span class="feature-mark" aria-hidden="true">✓</span>Le zoom pour profiter de chaque détail</li>
+            <li><span class="feature-mark" aria-hidden="true">✓</span>Votre progression conservée pour reprendre plus tard</li>
+          </ul>
+        </div>
+      </div>
+    </section>
+
+    <section class="collection-section shell" aria-labelledby="collection-title">
+      <div class="section-heading">
+        <div><p class="eyebrow">À CHACUN SON INSPIRATION</p><h2 id="collection-title">Une envie. Une œuvre.</h2></div>
+        <p>Nature, animaux, paysages ou chefs-d’œuvre…<br>Choisissez ce qui vous fait du bien.</p>
+      </div>
+      <div class="artworks">
+        <figure><div class="artwork-image sky"><img src="assets/orage.webp" width="900" height="900" loading="lazy" alt="Un paysage de champs dorés sous un ciel d’orage, en blocs colorés."></div><figcaption><span>Paysages</span>Une échappée au grand air</figcaption></figure>
+        <figure><div class="artwork-image apricot"><img src="assets/corgi.webp" width="900" height="900" loading="lazy" alt="Un corgi à grosse tête, assis au milieu de petites fleurs."></div><figcaption><span>Animaux</span>Une bonne dose de tendresse</figcaption></figure>
+        <figure><div class="artwork-image lilac"><img src="assets/nuit.webp" width="900" height="684" loading="lazy" alt="Un ciel étoilé bleu, d’après La Nuit étoilée, réalisé en blocs."></div><figcaption><span>Peintures</span>Un classique à redécouvrir</figcaption></figure>
+        <figure><div class="artwork-image sage"><img src="assets/maison.webp" width="900" height="900" loading="lazy" alt="Une petite maison au bord d’un étang, avec des arbres et des fleurs."></div><figcaption><span>Instants de vie</span>Un petit coin de tranquillité</figcaption></figure>
+      </div>
+      <p class="collection-footnote">Et une grille du jour pour garder votre rendez-vous créatif.</p>
+    </section>
+
+    <section id="atelier" class="studio-section shell" aria-labelledby="studio-title">
+      <div class="studio-visual">
+        <figure class="photo-original"><img src="assets/photo.webp" width="700" height="617" loading="lazy" alt="Photo de portrait utilisée pour l’exemple de transformation."><figcaption>Votre photo</figcaption></figure>
+        <figure class="photo-result"><img src="assets/studio.webp" width="1000" height="883" loading="lazy" alt="Ce même portrait transformé en grille de blocs dans l’Atelier photo."><figcaption>Votre prochaine création</figcaption></figure>
+        <span class="studio-spark" aria-hidden="true">✦</span>
+      </div>
+      <div class="studio-copy">
+        <p class="eyebrow">L’ATELIER PHOTO</p>
+        <h2 id="studio-title">Vos souvenirs ont de la couleur.</h2>
+        <p>Un portrait, un paysage, un moment que vous aimez. Importez votre photo et transformez-la en une grille à colorier.</p>
+        <p>Ajustez le niveau de détail et les couleurs, comparez le résultat, puis donnez une nouvelle vie à vos images.</p>
+        <span class="text-tag">L’Atelier photo est gratuit et illimité.</span>
+      </div>
+    </section>
+
+    <section class="creative-strip shell" aria-labelledby="create-title">
+      <div class="creative-copy"><p class="eyebrow">ET SI VOUS PARTIEZ D’UNE PAGE BLANCHE ?</p><h2 id="create-title">À vous de créer.</h2><p>Composez librement avec vos couleurs, jouez avec la largeur du feutre et gardez vos créations dans votre galerie. Puis encadrez-les, partagez-les ou exposez-les sur le Mur.</p><a class="text-link" href="/communaute/">Découvrir les règles de la communauté</a></div>
+      <div class="creative-art"><img src="assets/creation.webp" width="900" height="900" loading="lazy" alt="Une fleur orange dans un vase bleu, un exemple de création réalisé avec les blocs du jeu."></div>
+    </section>
+
+    <section id="questions" class="faq-section shell" aria-labelledby="faq-title">
+      <div><p class="eyebrow">AVANT VOTRE PREMIER BLOC</p><h2 id="faq-title">Quelques réponses.</h2><p>Une autre question ?<br><a class="text-link" href="mailto:pixelblockart.studio@gmail.com">Écrivez-nous</a></p></div>
+      <div class="faq-list">
+        <details><summary>Quand pourrai-je télécharger le jeu ?</summary><p>La sortie sur l’App Store et Google Play est en préparation. Les liens officiels seront ajoutés sur cette page dès qu’ils seront disponibles.</p></details>
+        <details><summary>Peut-on jouer sans abonnement ?</summary><p>Oui. Le jeu propose une version gratuite avec des publicités. Certaines grilles se débloquent définitivement après une vidéo. Le Premium reste facultatif : il ouvre l’accès à toutes les grilles, retire les publicités imposées et rend le sélecteur de couleurs illimité. Les vidéos facultatives de bonus restent proposées séparément.</p></details>
+        <details><summary>Est-ce qu’il faut savoir dessiner ?</summary><p>Non. Pour colorier une grille, il suffit d’associer les couleurs aux numéros. Le mode Créer vous laisse ensuite composer librement, si vous en avez envie.</p></details>
+        <details><summary>Que devient une photo importée ?</summary><p>La photo originale est traitée sur votre appareil. Vous décidez ensuite de conserver ou de publier l’œuvre obtenue. Retrouvez les détails sur les sauvegardes et les publications dans notre <a href="/">politique de confidentialité</a>.</p></details>
+        <details><summary>À qui s’adresse PixelBlock Art ?</summary><p>Le jeu s’adresse aux personnes de 13 ans et plus, sous réserve des règles applicables dans leur pays. Vous pouvez consulter les <a href="/conditions/">conditions d’utilisation</a> avant de jouer.</p></details>
+      </div>
+    </section>
+
+    <section class="closing" aria-labelledby="closing-title">
+      <div class="shell closing-inner"><img src="assets/icon-192.png" width="72" height="72" loading="lazy" alt=""><p class="eyebrow">PIXELBLOCK ART</p><h2 id="closing-title">Votre prochaine pause<br>prend couleur.</h2><p>Bientôt sur iPhone, iPad et Android.</p><a class="button primary" href="mailto:pixelblockart.studio@gmail.com">Contacter le studio</a></div>
+    </section>
+  </main>
+
+  <footer class="site-footer shell">
+    <div class="footer-top"><a class="brand" href="/jeu/"><img src="assets/icon-64.png" width="36" height="36" alt=""><span>PixelBlock <b>Art</b></span></a><p>La couleur, bloc après bloc.</p></div>
+    <nav aria-label="Informations légales et assistance"><a href="/">Confidentialité</a><a href="/conditions/">Conditions d’utilisation</a><a href="/communaute/">Communauté</a><a href="/assistance/">Assistance</a><a href="/suppression/">Supprimer un compte</a></nav>
+    <div class="footer-bottom"><p>© 2026 PixelBlock Art · Édité par Bleu Maxime</p><a href="mailto:pixelblockart.studio@gmail.com">pixelblockart.studio@gmail.com</a></div>
+    <p class="credits">Visuels des œuvres réalisés avec le moteur du jeu. Photo d’exemple : <a href="https://www.pexels.com/photo/woman-wearing-black-spaghetti-strap-top-415829/">Pixabay / Pexels</a>. Cette photo illustre uniquement la transformation proposée par l’Atelier.</p>
+  </footer>
+</body>
+</html>
